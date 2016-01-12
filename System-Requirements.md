@@ -13,8 +13,8 @@ To develop this code, the following must be installed.
 * [7Zip](http://www.7-zip.org/) used in Build script on Setup project, to generate a .Zip of all release files without an .MSI.
 * [Windows Installer XML (WiX) toolset 3.7](http://wixtoolset.org/releases/) (or newer)
 * Shaders:
-  * Windows SDK for Windows 8.1 (Includes DirectX SDK)
-  * or [DirectX Software Development Kit](https://www.microsoft.com/en-au/download/details.aspx?id=6812)
-  * [Shader Effects BuildTask and Templates](https://wpf.codeplex.com/downloads/get/40167)
+ * Windows SDK for Windows 8.1 (Includes DirectX SDK)
+ * or [DirectX Software Development Kit](https://www.microsoft.com/en-au/download/details.aspx?id=6812)
+ * [Shader Effects BuildTask and Templates](https://wpf.codeplex.com/downloads/get/40167)
 
 *Next Page: [Installation](https://github.com/midspace/SEToolbox/wiki/Installation)*
