@@ -17,4 +17,4 @@ To develop this code, the following must be installed.
   * or [DirectX Software Development Kit](https://www.microsoft.com/en-au/download/details.aspx?id=6812)
   * [Shader Effects BuildTask and Templates](https://wpf.codeplex.com/downloads/get/40167)
 
-**Next Page:** [Installation]
+*Next Page: [Installation](https://github.com/midspace/SEToolbox/wiki/Installation)*
