@@ -2,12 +2,12 @@
 ###### This documentation is still a work in progress
 
 #### Getting Started:
-* [Introduction]()
-* [System Requirements]()
-* [Installation]()
-* [Features]()
-* [Future plans]()
-* [Frequently Asked Questions]()
+* [Introduction](https://github.com/midspace/SEToolbox/wiki/Introduction)
+* [System Requirements](https://github.com/midspace/SEToolbox/wiki/System-Requirements)
+* [Installation](https://github.com/midspace/SEToolbox/wiki/Installation)
+* [Features](https://github.com/midspace/SEToolbox/wiki/Features)
+* [Future plans](https://github.com/midspace/SEToolbox/wiki/Future-Plans)
+* [Frequently Asked Questions](https://github.com/midspace/SEToolbox/wiki/Frequently-Asked-Questions)
 
 #### Details:
 * [Repair my game!]()
