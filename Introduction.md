@@ -1,5 +1,5 @@
 # Space Engineers Toolbox
-
+![](http://i.imgur.com/oRKNru1.jpg)
 
 This is a comprehensive 'world' Save Editor for the 'Space Engineers' Game, available on the Steam platform for PC.
 [www.spaceengineersgame.com](http://www.spaceengineersgame.com)
