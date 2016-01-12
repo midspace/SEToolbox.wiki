@@ -1,0 +1,64 @@
+### Download
+Download the latest release from [somewhere].  
+You have a choice of either a Windows .MSI installer, or a .Zip archive.
+
+### Install from .MSI
+1. Run the SEToolboxSetup.MSI by double clicking on it.
+1. Follow the prompts.
+1. Accept the EULA, which is a standard Common Public Licence.
+1. Specify a location to install, or leave it as the default location.
+1. And Install.
+1. Press Yes when the User Account Control prompts you.
+1. When it has completed installation, click Finish.
+1. To start, from the STart menu, navigate to "All Programs", "MidSpace", "SEToolbox", "Space Engineers Toolbox".
+1. Or from Windows 8, type SEToolbox.
+
+### Install from .ZIP
+
+1. Extract to a location of your choosing. This location should not be the same place as the existing Space Engineers application.
+1. To start, double click the "SEToolbox.exe"
+
+##### Uninstall from .MSI
+1. Run the SEToolboxSetup.MSI by double clicking on it.
+1. At the prompt, select "Remove".
+1. Press Yes when the User Account Control prompts you.
+1. When it has completed uninstall, click Finish.
+
+##### Alternative Uninstall from .MSI
+1. Navigate to Control Panel, Programs and Features.
+1. Search for "Space Engineers Toolbox".
+1. Select it, and press "Uninstall".
+1. Press Yes when the User Account Control prompts you.
+1. When it has completed uninstall, click Finish.
+
+### Running Space Engineers Toolbox the first time
+1. From the Start menu, you will find the Space Engineers toolbox in the following location.
+![](http://i.imgur.com/mzYoVaz.png)
+1. After starting it, a brief splash image will appear.
+1. SEToolbox will automatically locate the installation of Space Engineers during this time.
+1. If SEToolbox does not locate Space Engineers, it will pop up with the following dialog. Simply browse to the location of your Space Engineers installation. Once it is validated, press continue and the Space Engineers Toolbox will finish loading.
+![](http://i.imgur.com/vHx0g74.png)
+
+Specify the correct directory appropriate for your Windows System.  
+If you are running Windows **32 bit**, then make sure to choose the **'Bin' path**.  
+If you are running Windows **64 bit**, then make sure to choose the **'Bin64' path**.  
+SEToolbox should not have to ask you again, unless you move the game, or Keen Software House change the layout of the Space Engineers directories (Which in all likelihood will require a new release of SEToolbox).
+
+### Install issues
+
+**The shortcut is missing, or the application does not start**  
+If you believe there is an issue with installation, you can repair you install by running the SEToolboxSetup.MSI again, and selecting the "Repair" option when prompted. Remember to press Yes when the User Account Control prompts you.
+
+**The application has started but it is not on my primary monitor**  
+Any settings like the start up location on screen, or the stored location of Space Engineers can be reset when you start SEToolbox, simply by holding down the SHIFT key as you start up.
+
+**"Installation directory must be on local a hard Drive"**  
+Windows error: "Installation directory must be on a local drive"  
+This can happen on some Windows machines. To work around this, try executing the installer from an elevated command prompt:
+
+1. Open an elevated command prompt using one of the techniques on this page.
+1. cd to the folder containing the installer.
+1. Run the installer using msiexec, e.g.
+`msiexec /i "SEToolboxSetup-01.029.006.1.msi"`
+
+*Next page: [Features]()*
