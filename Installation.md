@@ -61,4 +61,4 @@ This can happen on some Windows machines. To work around this, try executing the
 1. Run the installer using msiexec, e.g.
 `msiexec /i "SEToolboxSetup-01.029.006.1.msi"`
 
-*Next page: [Features]()*
+*Next page: [Features](https://github.com/midspace/SEToolbox/wiki/Features)*
