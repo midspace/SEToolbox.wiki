@@ -1,5 +1,5 @@
 The Features of SEToolbox can be broadly broken down into 3 categories:  
-[Editing](), [Importing](), and [Repair]()
+[Editing](https://github.com/midspace/SEToolbox/wiki/Features#editing-content), [Importing](https://github.com/midspace/SEToolbox/wiki/Features#importing), and [Repair](https://github.com/midspace/SEToolbox/wiki/Features#save-game-repair)
 
 ### Editing content:
 **General:**
