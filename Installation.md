@@ -1,5 +1,5 @@
 ### Download
-Download the latest release from [somewhere].  
+Download the latest release from [somewhere]().  
 You have a choice of either a Windows .MSI installer, or a .Zip archive.
 
 ### Install from .MSI
