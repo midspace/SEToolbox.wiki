@@ -6,13 +6,14 @@
 When you installed Space Engineers through Steam, it is supposed to create registry entries that allow it to be uninstalled.  
 These registry entries detail the exact location of the game.  
 ![](http://i.imgur.com/Y87Rd69.png)  
-If the registry entries aren't there, then it is possible that SEToolbox cannot find where the game is installed.  
+If the registry entries aren't there, then it is possible that SEToolbox cannot find where the game is installed.
+
 If you don't have any registry entries at all, this may be because you recently moved your game folders or drives around. To fix this I recommend:
 * Backup the Space Engineers game.
 * Delete the game (through the "Delete local content..." menu).
 * Restore the game from the backup. - This will not affect any save files, as they are stored in a separate location. Any mods you have installed may be affected,
 * Run the game, which should install any pre-requisites and write all necessary registry entries.
-Alternatively, you can create the Registry Key manually with the following;
+Alternatively, you can create the Registry Key manually with the following:
 
 `    Windows Registry Editor Version 5.00  `
     
@@ -92,7 +93,8 @@ You receive one of the following messages when trying to access or save a world 
 
 Windows by default protects files in the c:\ProgramData directory from modification, unless you run an application with Administrator access.
 
-To run an application one time with a full administrator access token
+To run an application one time with a full administrator access token:
+
 1. Locate the program icon or a shortcut in Windows Explorer.
 1. Right-click the program icon or shortcut, and then click Run as administrator.
 1. When the UAC message is displayed, do one of the following:
