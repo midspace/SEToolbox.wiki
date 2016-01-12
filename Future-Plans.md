@@ -5,4 +5,4 @@ But in general, there are many things I wish to implement, including:
 * Lots more importing.
 * Improvements to Import capability.
 
-Next page: [Frequently Asked Questions](https://github.com/midspace/SEToolbox/wiki/Frequently-Asked-Questions)
+*Next page: [Frequently Asked Questions](https://github.com/midspace/SEToolbox/wiki/Frequently-Asked-Questions)*
