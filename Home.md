@@ -1,7 +1,7 @@
-### Welcome to the SEToolbox wiki!
+## Welcome to the SEToolbox wiki!
 ###### This documentation is still a work in progress
 
-##### Getting Started:
+#### Getting Started:
 * [Introduction]()
 * [System Requirements]()
 * [Installation]()
@@ -9,7 +9,7 @@
 * [Future plans]()
 * [Frequently Asked Questions]()
 
-##### Details:
+#### Details:
 * [Repair my game!]()
 * [Copying ships, stations & asteroids]()
 * [Command line parameters]()
@@ -34,5 +34,5 @@
 * Feedback
  * [Reporting bugs]()
 
-##### Development:
+#### Development:
 * [Working with and developing SEToolbox]()
