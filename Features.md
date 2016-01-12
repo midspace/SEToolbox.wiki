@@ -1,4 +1,4 @@
-The Features of SEToolbox can be broadly broken down into 3 categories
+The Features of SEToolbox can be broadly broken down into 3 categories:  
 [Editing](), [Importing](), and [Repair]()
 
 ### Editing content:
