@@ -4,35 +4,35 @@
 #### Getting Started:
 * [Introduction](https://github.com/midspace/SEToolbox/wiki/Introduction)
 * [System Requirements](https://github.com/midspace/SEToolbox/wiki/System-Requirements)
-* [Installation](https://github.com/midspace/SEToolbox/wiki/Installation)
-* [Features](https://github.com/midspace/SEToolbox/wiki/Features)
+* [Installation](https://github.com/midspace/SEToolbox/wiki/Installation) *missing top link*
+* [Features](https://github.com/midspace/SEToolbox/wiki/Features) *missing mirroring link*
 * [Future plans](https://github.com/midspace/SEToolbox/wiki/Future-Plans)
-* [Frequently Asked Questions](https://github.com/midspace/SEToolbox/wiki/Frequently-Asked-Questions)
+* [Frequently Asked Questions](https://github.com/midspace/SEToolbox/wiki/Frequently-Asked-Questions) *missing top link*
 
 #### Details:
-* [Repair my game!]()
-* [Copying ships, stations & asteroids]()
-* [Command line parameters]()
-* [Importing 3D Models]()
-* [Import 3D models into Asteroids]()
-* [Importing Images]()
-* [Create Asteroid Field]()
-* [Merge Asteroids]()
-* [New Asteroid file format]()
-* [Moving objects]()
-* [Mirroring and Symmetry]()
+* [Repair my game!]() *todo* 
+* [Copying ships, stations & asteroids]() *todo* 
+* [Command line parameters]() *todo* 
+* [Importing 3D Models]() *todo* 
+* [Import 3D models into Asteroids]() *todo* 
+* [Importing Images]() *todo* 
+* [Create Asteroid Field]() *todo* 
+* [Merge Asteroids]() *todo* 
+* [New Asteroid file format]() *todo* 
+* [Moving objects]() *todo* 
+* [Mirroring and Symmetry]() *todo* 
 * Edit
 * Delete multiple objects
 * Change Player suit
 * Reset player velocity
 * Ships
- * [Joining Ships together]()
- * [Framework]()
+ * [Joining Ships together]() *todo* 
+ * [Framework]() *todo*
  * Repair ship
  * Reset ship velocity
  * Convert ship armour types
 * Feedback
- * [Reporting bugs]()
+ * [Reporting bugs]() *todo*
 
 #### Development:
-* [Working with and developing SEToolbox]()
+* [Working with and developing SEToolbox]() *todo*
