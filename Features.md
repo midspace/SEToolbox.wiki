@@ -52,4 +52,4 @@ Creates new 'Character' if one is not found.
 Replaces 'Ladder' with 'Passage' component. (KeenSH removed the Ladder cube in an earlier release, and if a world still has a Ladder in it, it mysteriously turns into a turret and removes some of the nearby cubes as a result.)
 
 
-*Next page: [Future Plans](https://github.com/midspace/SEToolbox/wiki/FuturePlans)*
+*Next page: [Future Plans](https://github.com/midspace/SEToolbox/wiki/Future-Plans)*
