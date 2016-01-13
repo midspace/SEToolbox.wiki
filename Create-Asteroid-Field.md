@@ -19,9 +19,9 @@ But SEToolbox does give you the flexibility of specifying how much (within the b
 * Adding more asteroids. By default there is one asteroid.
 * You can press "Add", or Alt+A to add another asteroid.
 * Selecting an existing asteroid in the row and pressing "Add" to copy that same data.
-* This means you can press Alt+A 30 times, and quickly get 30 asteroids.
-* Or you can go crazy and hold down Alt+A.  That's why there is a number on the left to tell you how many you have.
-* I've created a asteroid field of 300 of the "many_medium_asteroids" in this manner, which looks good spread out.
+ * This means you can press Alt+A 30 times, and quickly get 30 asteroids.
+ * Or you can go crazy and hold down Alt+A.  That's why there is a number on the left to tell you how many you have.
+ * I've created a asteroid field of 300 of the "many_medium_asteroids" in this manner, which looks good spread out.
 
 You can tune or adjust the ore, or the base asteroid until you are happy, and then press "Create".  
 After a short moment, all asteroid will be created in your save 'world'.
