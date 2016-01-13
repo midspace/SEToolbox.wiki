@@ -5,7 +5,7 @@
 * [Introduction](Introduction)
 * [System Requirements](System-Requirements)
 * [Installation](Installation)
-* [Features](Features) *missing mirroring link*
+* [Features](Features)
 * [Future plans](Future-Plans)
 * [Frequently Asked Questions](Frequently-Asked-Questions)
 
