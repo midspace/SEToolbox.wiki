@@ -11,7 +11,7 @@
 
 #### Details:
 * [Repair my game!](Repair)
-* [Copying ships, stations & asteroids](Copying)
+* [Copying ships, stations, asteroids](Copying-Ships%2C-Stations%2C-Asteroids)
 * [Command line parameters](Command-line-parameters)
 * [Importing 3D Models](Importing-3D-Models)
 * [Import 3D models into Asteroids](Import-3D-models-into-Asteroids) 
