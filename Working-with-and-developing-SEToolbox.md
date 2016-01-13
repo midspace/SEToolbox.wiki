@@ -2,6 +2,11 @@
 
 ## Developer/Build Requirements
 I haven't started using NuGet for these things, but it is a consideration.
+
+To develop this code, the following must be installed.
+* [Space Engineers Game](http://www.spaceengineersgame.com/)
+* [MS .NET Framework 4.0](https://www.microsoft.com/en-au/download/details.aspx?id=17851)
+
 * [7Zip](http://www.7-zip.org/) - used in Build script on Setup project, to generate a .Zip of all release files without an .MSI.
 * [Windows Installer XML (WiX) toolset 3.10](http://wixtoolset.org/releases/) - Generates the .msi installer package.
 * Shaders:
