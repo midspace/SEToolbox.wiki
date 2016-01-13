@@ -1,5 +1,5 @@
 ### The first thing you should check...
-##### Always make sure you have downloaded and installed the [latest version](https://github.com/midspace/SEToolbox/releases/latest) of the Toolbox.
+##### Always make sure you have downloaded and installed the [latest version](../releases/latest) of the Toolbox.
 
 ### SEToolbox cannot find Space Engineers
 
