@@ -1,7 +1,7 @@
 ##### The Features of SEToolbox can be broadly broken down into 3 categories:
-* [Editing](https://github.com/midspace/SEToolbox/wiki/Features#editing-content)
-* [Importing](https://github.com/midspace/SEToolbox/wiki/Features#importing)
-* [Repair](https://github.com/midspace/SEToolbox/wiki/Features#save-game-repair)
+* [Editing](Features#editing-content)
+* [Importing](Features#importing)
+* [Repair](Features#save-game-repair)
 
 ### Editing content:
 **General:**
@@ -57,4 +57,4 @@ This will open your save game and look at common issues some players have had wi
 * Replaces 'Ladder' with 'Passage' component. (KeenSH removed the Ladder cube in an earlier release, and if a world still has a Ladder in it, it mysteriously turns into a turret and removes some of the nearby cubes as a result.)
 
 
-*Next page: [Future Plans](https://github.com/midspace/SEToolbox/wiki/Future-Plans)*
+*Next page: [Future Plans](./Future-Plans)*
