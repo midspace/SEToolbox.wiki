@@ -1,4 +1,4 @@
-Repair will look for the following issues in your savegame.
+### Repair will look for the following issues in your savegame.
 * Finds 'Character' player when duplicated in cockpit
 * Creates new 'Character' if one is not found.
 * Replaces the obsolete 'Ladder' with a 'Passage' a cube.
