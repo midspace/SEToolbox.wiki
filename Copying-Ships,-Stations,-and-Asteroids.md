@@ -1,6 +1,6 @@
 **There are two methods for copying from one work to another.**
-* [Export and Import Menu](https://github.com/midspace/SEToolbox/wiki/Copying#export-and-import-menu)
-* [Drag-Drop](https://github.com/midspace/SEToolbox/wiki/Copying#drag-drop)
+* [Export and Import Menu](Copying#export-and-import-menu)
+* [Drag-Drop](Copying#drag-drop)
 
 ### Export and Import Menu
 "Export" will allow you to export any item, to a file with the .sbc file extension.  
