@@ -1,4 +1,4 @@
-###### This documentation is still a work in progress
+### File Types
 
 The following file types are supported:
 * .3ds
@@ -7,6 +7,8 @@ The following file types are supported:
 * .objx
 * .stl
 * .off
+
+### Import 3D Model
 
 ![](http://imgur.com/3FB8Jn6.png)
 
