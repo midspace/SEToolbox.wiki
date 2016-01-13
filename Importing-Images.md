@@ -15,7 +15,7 @@ In either Light or Heavy armour.
 
 If you have a .GIF or a .PNG with transparency, no block is created, allowing for complex floating images.
 
-![](http://imgur.com/66q4SCV)
+![](http://imgur.com/66q4SCV.png)
 
 Examples:
 [image:http://cloud-2.steampowered.com/ugc/579021097214062186/DD258F12311A1AB4805870F2478D1BD0FD47E5F7/]
