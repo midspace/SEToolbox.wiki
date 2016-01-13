@@ -39,7 +39,7 @@ Basics: You slice the ship in half and delete one side, before using the Mirror 
 
 10. Load the 'world' in SEToolbox, and apply mirroring!
 
-![](http://imgur.com/3FB8Jn6.png)
+![](http://imgur.com/zS7jkvg.png)
 
 11. Reload in Space Engineers, and you are done!
 [image:10Finished.jpg]
