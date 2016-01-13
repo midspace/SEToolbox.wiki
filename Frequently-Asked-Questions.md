@@ -109,4 +109,4 @@ If you wish to check the settings that have been stored without reseting them, t
 `[HKEY_CURRENT_USER\Software\MidSpace\SEToolbox]`  
 ![](http://i.imgur.com/hpKgZPH.png)
 
-*Return to [Home](../)*
+*Return to [Home](./)*
