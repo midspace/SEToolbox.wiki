@@ -17,7 +17,7 @@
 * [Import 3D models into Asteroids](Import-3D-models-into-Asteroids) 
 * [Importing Images](Importing-Images)
 * [Create Asteroid Field](Create-Asteroid-Field)
-* [Merge Asteroids]() *todo* 
+* [Merge Asteroids](Merging-Asteroids)
 * [New Asteroid file format](New-Asteroid-file-format)
 * [Moving objects](Moving-objects)
 * [Mirroring and Symmetry](Mirroring-and-Symmetry)
