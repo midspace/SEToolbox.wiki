@@ -32,7 +32,7 @@
  * Reset ship velocity
  * Convert ship armour types
 * Feedback
- * [Reporting bugs]() *todo*
+ * [Reporting bugs](Reporting-bugs)
 
 #### Development:
 * [Working with and developing SEToolbox](Working-with-and-developing-SEToolbox)
