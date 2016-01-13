@@ -28,7 +28,7 @@
 * Reset ship velocity and spin to zero.
 * Reverse ship velocity and spin.
 * Rejoin a ship broken in two parts.
-* Mirror any ship/station. See the [Mirroring and Symmetry]() guide.
+* Mirror any ship/station. See the [Mirroring and Symmetry](Mirroring-and-Symmetry).
 
 ### Importing
 
