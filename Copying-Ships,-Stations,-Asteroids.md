@@ -1,6 +1,6 @@
 **There are two methods for copying from one work to another.**
-* [Export and Import Menu](Copying#export-and-import-menu)
-* [Drag-Drop](Copying#drag-drop)
+* [Export and Import Menu](Copying-Ships%2C-Stations%2C-Asteroids#export-and-import-menu)
+* [Drag-Drop](Copying-Ships%2C-Stations%2C-Asteroids#drag-drop)
 
 ### Export and Import Menu
 "Export" will allow you to export any item, to a file with the .sbc file extension.  
