@@ -35,4 +35,4 @@
  * [Reporting bugs]() *todo*
 
 #### Development:
-* [Working with and developing SEToolbox]() *todo*
+* [Working with and developing SEToolbox](../Working-with-and-developing-SEToolbox)
