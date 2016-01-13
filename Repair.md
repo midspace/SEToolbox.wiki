@@ -1,5 +1,3 @@
-**This page needs to be reviewed and updated for relevance and accuracy since moving to GitHub.**
-
 Repair will look for the following issues in your savegame.
 * Finds 'Character' player when duplicated in cockpit
 * Creates new 'Character' if one is not found.
