@@ -14,32 +14,41 @@ Basics: You slice the ship in half and delete one side, before using the Mirror 
 ![](http://imgur.com/3FB8Jn6.png)
 
 2. Open in Space Engineers, and marvel at how great it looks, and how unsymmetrical it appears.
-[image:01Unsymmetrical.jpg]
+
+![](http://imgur.com/PNimkt0.jpg)
 
 3. Slice through the center of the ship, taking off the half you find ugly. If you can't decide, just flip a coin.
-[image:02Slice.jpg]
+
+![](http://imgur.com/NmCy4e5.jpg)
 
 4. Make sure you have cut all the way through.  double check.
-[image:03Halved.jpg]
+
+![](http://imgur.com/WEZvHWS.jpg)
 
 5. Delete the side you side you don't want.
-[image:04DeleteHalf.jpg]
+
+![](http://imgur.com/K1XkzhO.jpg)
 
 6. Create some nice photos of this moment.  (Here's what the inside looks like everyone!)
-[image:05Inspect.jpg]
+
+![](http://imgur.com/B54Bu4s.jpg)
 
 7. Set an even 'symmetry' plane (you may have to add an extra block here to get the plane in the correct place), using the 'M' and 'N' keys.
-[image:06SetSymmetryEven.jpg]
+
+![](http://imgur.com/8bqKOT9.jpg)
  
 8. Or set and odd 'symmetry' plane (just remember to not delete the centreline cubes), using the 'M' and 'N' keys.
-[image:07SetSymmetryOdd.jpg]
+
+![](http://imgur.com/cqj7X4N.jpg)
 
 9. Save and Exit.
-[image:08Save.jpg]
+
+![](http://imgur.com/O0QMDdr.jpg)
 
 10. Load the 'world' in SEToolbox, and apply mirroring!
 
 ![](http://imgur.com/zS7jkvg.png)
 
 11. Reload in Space Engineers, and you are done!
-[image:10Finished.jpg]
+
+![](http://imgur.com/461BG9A.jpg)
