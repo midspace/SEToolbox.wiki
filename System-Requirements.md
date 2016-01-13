@@ -6,4 +6,4 @@
 
 Please note that if you have the Space Engineers game installed, you should already have the MS .NET Framework 4.0 installed.
 
-*Next Page: [Installation](https://github.com/midspace/SEToolbox/wiki/Installation)*
+*Next Page: [Installation](./Installation)*
