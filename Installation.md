@@ -1,5 +1,5 @@
 ### Download
-Download the latest from the [releases](https://github.com/midspace/SEToolbox/releases/latest) page.
+Download the latest from the [releases](../releases/latest) page.
 You have a choice of either a Windows .MSI installer, or a .Zip archive.
 
 ### Install from .MSI
