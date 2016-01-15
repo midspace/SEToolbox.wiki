@@ -9,3 +9,9 @@ Can be generated in either Light or Heavy armour.
 If you have a .GIF or a .PNG with transparency, no block is created, allowing for complex floating images.
 
 ![](http://imgur.com/66q4SCV.png)
+
+![](http://imgur.com/qVeZjSW.jpg)
+
+![](http://imgur.com/YjesufH.jpg)
+
+![](http://imgur.com/ylR2yjP.jpg)
