@@ -19,12 +19,18 @@ These don't need to be installed (But we need to be aware of any updates. Best t
 * [HelixToolkit](https://helixtoolkit.codeplex.com/) (for opening 3D mesh files, and displaying).
 * [SharpZipLib](http://www.icsharpcode.net/OpenSource/SharpZipLib)
 
-## Independent development
-The project is signed with a password protected strong name key file.
- 
-If you wish to work with the SEToolbox codebase independently of Codeplex, then you need to open the project properties of the "SEToolbox.ImageShaders" and "SEToolbox.ImageLibrary" projects, and turn off signing.
+## Local references
+When references the Keen assemblies from your installation of Space Engineers:
 
-This will allow you to build in Visual Studio without problems.
+1. Copy `Main\SEToolbox\global.targets` to `Main\SEToolbox\user.targets`.
+1. Open the `user.targets` file.
+1. Modify the `MainPath` to indicate the path to SpaceEngineers in the Steam directory on your computer.
+1. Make sure to close and re-open the solution in Visual Studio as it does not refresh automatically when a linked .targets file is updated.
+
+## Independent development
+Some projects are signed with a strong name key file.
+ 
+The is no need to remove or turn off the signing on the "SEToolbox.ImageShaders" and "SEToolbox.ImageLibrary" projects as they are not currently password protected.
 
 ## Debugging
 Always make sure you have copied the current SandBox and VRage assemblies from the "Steam\SteamApps\common\SpaceEngineers\Bin64\" folder to the solution's References folder.
