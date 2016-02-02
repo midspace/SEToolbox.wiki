@@ -10,7 +10,7 @@ You have a choice of either a Windows .MSI installer, or a .Zip archive.
 1. And Install.
 1. Press Yes when the User Account Control prompts you.
 1. When it has completed installation, click Finish.
-1. To start, from the STart menu, navigate to "All Programs", "MidSpace", "SEToolbox", "Space Engineers Toolbox".
+1. To start, from the Start menu, navigate to "All Programs", "MidSpace", "SEToolbox", "Space Engineers Toolbox".
 1. Or from Windows 8, type SEToolbox.
 
 ### Install from .ZIP
@@ -50,7 +50,7 @@ SEToolbox should not have to ask you again, unless you move the game, or Keen So
 If you believe there is an issue with installation, you can repair you install by running the SEToolboxSetup.MSI again, and selecting the "Repair" option when prompted. Remember to press Yes when the User Account Control prompts you.
 
 **The application has started but it is not on my primary monitor**  
-Any settings like the start up location on screen, or the stored location of Space Engineers can be reset when you start SEToolbox, simply by holding down the SHIFT key as you start up.
+Any settings like the start up location on screen, or the stored location of Space Engineers can be reset when you start SEToolbox, simply by holding down the `SHIFT` key as you start up.
 
 **"Installation directory must be on local a hard Drive"**  
 Windows error: "Installation directory must be on a local drive"  
@@ -59,6 +59,6 @@ This can happen on some Windows machines. To work around this, try executing the
 1. Open an elevated command prompt using one of the techniques on this page.
 1. cd to the folder containing the installer.
 1. Run the installer using msiexec, e.g.
-`msiexec /i "SEToolboxSetup-01.029.006.1.msi"`
+`msiexec /i "SEToolboxSetup-01.120.006.1-en.msi"`
 
 *Next page: [Features](./Features)*
