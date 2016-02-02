@@ -7,6 +7,7 @@
 * [Installation](Installation)
 * [Features](Features)
 * [Future plans](Future-Plans)
+* [Current issues](Current-Issues)
 * [Frequently Asked Questions](Frequently-Asked-Questions)
 
 #### Details:
