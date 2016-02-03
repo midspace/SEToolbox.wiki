@@ -9,7 +9,7 @@ SETOOLBOX.EXE **/WR [GameName|Path] [ReportFile]**
 * [ReportFile] is the name of the file that will be generated. Supported file types are .HTM, .HTML, .TXT, .XML
 
 Examples:
-* /WR "Easy Start Report" "c:\temp\Easy Start Report.txt"
-* /WR "C:\Users\%USERNAME%\AppData\Roaming\SpaceEngineersDedicated\Saves\Super Excellent Map\sandbox.sbc" "c:\temp\Super Excellent Map.txt"
-* /WR "C:\Users\%USERNAME%\AppData\Roaming\SpaceEngineersDedicated\Saves\Super Excellent Map" "c:\temp\Super Excellent Map.txt"
-* /WR "\\SERVER\Dedicated Saves\Super Excellent Map" "\\SERVER\Reports\Super Excellent Map.txt"
+* `/WR "Easy Start Report" "c:\temp\Easy Start Report.txt"`
+* `/WR "C:\Users\%USERNAME%\AppData\Roaming\SpaceEngineersDedicated\Saves\Super Excellent Map\sandbox.sbc" "c:\temp\Super Excellent Map.txt"`
+* `/WR "%AppData%\SpaceEngineersDedicated\Saves\Super Excellent Map" "c:\temp\Super Excellent Map.txt"`
+* `/WR "\\SERVER\Dedicated Saves\Super Excellent Map" "\\SERVER\Reports\Super Excellent Map.txt"`
