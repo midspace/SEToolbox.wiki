@@ -37,3 +37,4 @@
 
 #### Development:
 * [Working with and developing SEToolbox](Working-with-and-developing-SEToolbox)
+* [Developer guidelines](Developer-guidelines)
