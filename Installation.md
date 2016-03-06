@@ -34,7 +34,7 @@ Specify the correct directory appropriate for your Windows System.<br/>
 	SEToolbox should not have to ask you again, unless you move the game, or Keen Software House change the layout of 	the Space Engineers directories (Which in all likelihood will require a new release of SEToolbox).
 1. Once your press continue, you will be prompted with a warning. This warning will appear every time there is a change to Space Engineers, as it will need to copy the required files to it's own installation directory, which requires UAC permission.
 ![](http://i.imgur.com/sM8E2Zm.png)
-1. Once you confirm UAC for the SEToolboxUpdate.exe, it will copy the required files from Space Engineers and run.
+1. Once you confirm UAC for the SEToolboxUpdate.exe, it will copy the required files from Space Engineers and run.<br/>
 ![](http://i.imgur.com/CDW8yTQ.png)
 1. Once complete, SEToolbox will automatically start up.
 
