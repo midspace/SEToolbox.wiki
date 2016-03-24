@@ -4,18 +4,18 @@
 The current Asteroid file format does not work. Please read the following document on the [New Asteroid file format](New-Asteroid-file-format) for a work around.
 
 ### Avast Antivirus / SEToolbox frozen on startup
-It's come to our attention since version 1.126, that upon launching SEToolbox with the Avast free Antivirus installed, will cause SEToolbox to freeze, and Avast to uses 100% CPU.
+It's come to our attention since version 1.126, that upon launching SEToolbox with the Avast free Antivirus installed, will cause SEToolbox to freeze, and Avast to uses 100% CPU.<br/>
+I would not recommend disabling your antivirus software, but you can instruct Avast it ignore SEToolbox by adding it to its exception list.<br/>
 
-I would not recommend disabling your antivirus software, but you can instruct Avast it ignore SEToolbox by adding it to its exception list.
+Please read the following on how to do this.<br/>
+http://www.getavast.net/support/managing-exceptions<br/>
 
-Please read the following on how to do this.
+There are 2 applications that are part of the installation. Currently I have no idea if one or the other is causing the issue.<br/>
+SEToolbox.exe<br/>
+SEToolboxUpdate.exe<br/>
 
-http://www.getavast.net/support/managing-exceptions
-
-If you are concerned about SEToolbox containing a virus, Avast themselves recommend using www.virustotal.com to scan the application to verify that it is clean.
-
-You can instruct virustotal to virus scan the file via the download url, like this: 
-
+If you are concerned about SEToolbox containing a virus, Avast themselves recommend using www.virustotal.com to scan the application to verify that it is clean.<br/>
+You can instruct virustotal to virus scan the file via the download url, like this: <br/>
 https://github.com/midspace/SEToolbox/releases/download/v1.126.003.1/SEToolbox-01.126.003.1.zip
 
 
