@@ -41,7 +41,7 @@ Specify the correct directory appropriate for your Windows System.<br/>
 ## Install issues
 
 ### The shortcut is missing, or the application does not start
-If you believe there is an issue with installation, you can repair you install by running the SEToolboxSetup.MSI again, and selecting the "Repair" option when prompted. Remember to press Yes when the User Account Control prompts you.
+If you believe there is an issue with installation, you can repair your install by running the SEToolboxSetup.MSI again, and selecting the "Repair" option when prompted. Remember to press Yes when the User Account Control prompts you.
 
 ### The application has started but it is not on my primary monitor
 Any settings like the start up location on screen, or the stored location of Space Engineers can be reset when you start SEToolbox, simply by holding down the `SHIFT` key as you start up.
