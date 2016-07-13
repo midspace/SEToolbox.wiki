@@ -3,7 +3,9 @@ I haven't started using NuGet for these things, but it is a consideration.
 
 To develop this code, the following must be installed.
 * [Space Engineers Game](http://www.spaceengineersgame.com/)
-* [MS .NET Framework 4.0](https://www.microsoft.com/en-au/download/details.aspx?id=17851). Currently the game is also .NET 4.0, so to retain compatibility with those users, SEToolbox is also .NET 4.0.
+* Visual Studio 2015.  A free version is available called [Visual Studio Community 2015](https://www.visualstudio.com/downloads/download-visual-studio-vs). See [license terms](https://www.visualstudio.com/support/legal/mt171547) to work with it.
+* [MS .NET Framework 4.0](https://www.microsoft.com/en-au/download/details.aspx?id=17851) (or [Offline installer](https://www.microsoft.com/en-us/download/details.aspx?id=17718))
+* [MS .NET Framework 4.6.1](https://www.microsoft.com/en-us/download/details.aspx?id=49981) (or [Offline installer](https://www.microsoft.com/en-au/download/details.aspx?id=49982)) Currently the game is also .NET 4.6.1, so to retain compatibility with those users, SEToolbox is also .NET 4.6.1.
 * [7Zip](http://www.7-zip.org/) - used in Build script on Setup project, to generate a .Zip of all release files without an .MSI.
 * [Windows Installer XML (WiX) toolset](http://wixtoolset.org/releases/) - Generates the .msi installer package. 3.10.1 and above is recommended for Visual Studio 2015.
 * Shaders:
