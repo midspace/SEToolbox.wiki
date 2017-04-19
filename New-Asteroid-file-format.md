@@ -14,7 +14,7 @@ Once they are loaded into Space Engineers it will convert these automatically to
 This process is one way only.
 
 First you must download a copy of the old version of asteroids which SEToolbox can read from here.
-[https://www.dropbox.com/s/0cbk9y72o07xpis/SE-VoxelMaps-v59.zip?dl=0](https://www.dropbox.com/s/0cbk9y72o07xpis/SE-VoxelMaps-v59.zip?dl=0)
+[https://www.dropbox.com/s/0cbk9y72o07xpis/SE-VoxelMaps-v59.zip?dl=1](https://www.dropbox.com/s/0cbk9y72o07xpis/SE-VoxelMaps-v59.zip?dl=1)
 
 Extract the files to a location you won't delete accidently.
 All the files will be called "old_ .... .vx2".
