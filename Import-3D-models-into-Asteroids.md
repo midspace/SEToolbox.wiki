@@ -15,7 +15,7 @@ Space Engineers does not allow asteroids much bigger than a 600x600x600 cube bec
 
 
 ### Import version 1
-The first version of converting and importing a model into an voxel asteroid for Space Engineers.  
+The first version of converting and importing a model into a voxel asteroid for Space Engineers.  
 It can be selected through the "Import", "3D Model" menu.  
 Select your model file, and make sure to change "Type" to "Asteroid".
 
@@ -25,14 +25,14 @@ The result is a little bloated, and not as smooth. Visually you will steps or te
 ![](http://imgur.com/wFpkb8X.png)
 
 ### Import version 2
-The second version of converting and importing a model into an voxel asteroid for Space Engineers.  
+The second version of converting and importing a model into a voxel asteroid for Space Engineers.  
 It can be selected through the "Import", "3D Model for Asteroid" menu.
 
 Version 2 is much slower, but highly accurate (depending on the quality options selected).  
 Each face of the original model is carefully calculated to find the volume required to fill each voxel in the conversion.  
 As speed is a critical issue, this method has been optimized to utilize all CPU cores to their fullest.  
 Because the CPU can run at 100% utilization, it is possible to make a computer too busy to do any other tasks whilst a conversion is happening. Very large and complex models can take more than 20 hours.  
-It is strongly suggested that tests are carried out fist with scaled down models.
+It is strongly suggested that tests are carried out first with scaled down models.
 
 ![](http://imgur.com/TGwqbsL.png)
 
