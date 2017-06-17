@@ -15,9 +15,9 @@ To develop this code, the following must be installed.
  * Common [issues](http://blogs.msdn.com/b/chuckw/archive/2011/12/09/known-issue-directx-sdk-june-2010-setup-and-the-s1023-error.aspx) when installing the Shader.
 
 ## Resources
-These don't need to be installed (But we need to be aware of any updates. Best to "Follow" the projects on CodePlex to check for any new releases):
-* [HelixToolkit](https://helixtoolkit.codeplex.com/) (for opening 3D mesh files, and displaying).
-* [SharpZipLib](http://www.icsharpcode.net/OpenSource/SharpZipLib)
+These don't need to be installed (But we need to be aware of any updates. Best to "Follow" the projects on GitHub to check for any new releases):
+* [HelixToolkit](https://github.com/helix-toolkit) (for opening 3D mesh files, and displaying).
+* All other references are nuget packages, and require your visual studio to download before compiling.
 
 ## Local references
 When references the Keen assemblies from your installation of Space Engineers:
