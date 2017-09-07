@@ -11,7 +11,7 @@ To develop this code, the following must be installed.
 * Shaders:
  * [Windows SDK for Windows 8.1 (Includes DirectX SDK)](http://msdn.microsoft.com/en-us/windows/desktop/aa904949) - binaries will be installed to C:\Program Files (x86)\Windows Kits\8.0\bin\x86
  * [Shader Effects BuildTask and Templates.zip](https://wpf.codeplex.com/downloads/get/40167) - Install the ShaderBuildTaskSetup.msi
- * Shader [Documentation](https://wpffx.codeplex.com/) - for any questions you have on the Shader.
+ * Shader [WPF Futures](https://wpf.codeplex.com/releases/view/14962) [Documentation](https://wpffx.codeplex.com/) - for any questions you have on the Shader.
  * Common [issues](http://blogs.msdn.com/b/chuckw/archive/2011/12/09/known-issue-directx-sdk-june-2010-setup-and-the-s1023-error.aspx) when installing the Shader.
 
 ## Resources
