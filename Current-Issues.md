@@ -20,9 +20,10 @@ https://github.com/midspace/SEToolbox/releases/download/v1.126.003.1/SEToolbox-0
 
 
 ### No Icons
-If you do not see any icons for cubes, components, etc.,
-This will be because you have mapped SEToolbox to the Space Engineers Dedicated server.
-The Dedicated server does not contain any icons or textures for cubes or components.
+If you do not see any icons for cubes, components, etc.,<br/>
+None of the icons work since Keen changed to using Textures with pre-multipled alpha. I do not know how to decode these outside of the GPU currently.<br/>
+~~This will be because you have mapped SEToolbox to the Space Engineers Dedicated server.
+The Dedicated server does not contain any icons or textures for cubes or components.~~
 
 
 ### Other
