@@ -32,7 +32,8 @@
  * Repair ship
  * Reset ship velocity
  * Convert ship armour types
-* Feedback
+
+#### Feedback:
  * [Reporting bugs](Reporting-bugs)
 
 #### Development:
