@@ -18,8 +18,6 @@ https://ackuna.com/translate-/space-engineers-toolbox/at-a-glance/german
 https://ackuna.com/translate-/space-engineers-toolbox/at-a-glance/chinese-simplified
 
 
-
 ***
-
 
 *Next page: [Future Plans](./Future-Plans)*
