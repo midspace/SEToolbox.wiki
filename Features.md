@@ -57,4 +57,4 @@ This will open your save game and look at common issues some players have had wi
 * Replaces 'Ladder' with 'Passage' component. (KeenSH removed the Ladder cube in an earlier release, and if a world still has a Ladder in it, it mysteriously turns into a turret and removes some of the nearby cubes as a result.)
 
 
-*Next page: [Future Plans](./Future-Plans)*
+*Next page: [Languages](./Languages)*
