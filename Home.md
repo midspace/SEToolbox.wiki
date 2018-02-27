@@ -6,6 +6,7 @@
 * [System Requirements](System-Requirements)
 * [Installation](Installation)
 * [Features](Features)
+* [Languages](Languages)
 * [Future plans](Future-Plans)
 * [Current issues](Current-Issues)
 * [Frequently Asked Questions](Frequently-Asked-Questions)
