@@ -1,4 +1,12 @@
-**This page needs to be reviewed and updated for relevance and accuracy since moving to GitHub.**
+## **As of Apr 7 2018, this issue has been resolved.**
+
+Please stop using the older .vx2 asteroids in the "Custom Voxel Path".<br/>
+You will see performance issues when attempting to import these older asteroids, as they are slower to load in SEToolbox.<br/>
+
+
+***
+
+**The following has been only been retained as a reference.**
 
 As of December 2014, version 01.060 of Space Engineers I am unable support the newest .vx2 asteroid file format (there was an earlier .vx2 which is fine) in SEToolbox.
 It has changed too substantially. 
