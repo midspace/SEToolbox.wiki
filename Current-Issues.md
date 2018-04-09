@@ -1,7 +1,9 @@
 ## The following are current known issues in SEToolbox:
 
 ### Asteroids
-The current Asteroid file format does not work. Please read the following document on the [New Asteroid file format](New-Asteroid-file-format) for a work around.
+~~The current Asteroid file format does not work. Please read the following document on the [New Asteroid file format](New-Asteroid-file-format) for a work around.~~<br/>
+As of Apr 7 2018, release [v1.186.500.2](https://github.com/midspace/SEToolbox/releases/tag/v1.186.500.2) has enabled the viewing and edited of asteroid materials again.
+
 
 ### Avast Antivirus / SEToolbox frozen on startup
 It's come to our attention since version 1.126, that upon launching SEToolbox with the Avast free Antivirus installed, will cause SEToolbox to freeze, and Avast to uses 100% CPU.<br/>
