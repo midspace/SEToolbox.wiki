@@ -23,19 +23,16 @@ You have a choice of either a Windows .MSI installer, or a .Zip archive.
 
 ## Running Space Engineers Toolbox the first time
 1. From the Start menu, you will find the Space Engineers toolbox in the following location.
-![](http://i.imgur.com/mzYoVaz.png)
+![](https://raw.githubusercontent.com/midspace/SEToolbox/master/Documentation/Images/Desktop_01.png)
 1. After starting it, a brief splash image will appear.
 1. SEToolbox will automatically locate the installation of Space Engineers during this time.
 1. If SEToolbox does not locate Space Engineers, it will pop up with the following dialog. Simply browse to the location of your Space Engineers installation. Once it is validated, press continue and the Space Engineers Toolbox will finish loading.
-![](http://i.imgur.com/vHx0g74.png)<br/>
-Specify the correct directory appropriate for your Windows System.<br/>
-  * If you are running Windows **32 bit**, then make sure to choose the **'Bin' path**.  
-  * If you are running Windows **64 bit**, then make sure to choose the **'Bin64' path**.  
+![](https://raw.githubusercontent.com/midspace/SEToolbox/master/Documentation/Images/Update_01.png)<br/>
 	SEToolbox should not have to ask you again, unless you move the game, or Keen Software House change the layout of 	the Space Engineers directories (Which in all likelihood will require a new release of SEToolbox).
 1. Once your press continue, you will be prompted with a warning. This warning will appear every time there is a change to Space Engineers, as it will need to copy the required files to it's own installation directory, which requires UAC permission.
-![](http://i.imgur.com/sM8E2Zm.png)
+![](https://raw.githubusercontent.com/midspace/SEToolbox/master/Documentation/Images/Update_02.png)
 1. Once you confirm UAC for the SEToolboxUpdate.exe, it will copy the required files from Space Engineers and run.<br/>
-![](http://i.imgur.com/CDW8yTQ.png)
+![](https://raw.githubusercontent.com/midspace/SEToolbox/master/Documentation/Images/Update_03.png)
 1. Once complete, SEToolbox will automatically start up.
 
 ## Install issues
@@ -54,16 +51,6 @@ This can happen on some Windows machines. To work around this, try executing the
 1. cd to the folder containing the installer.
 1. Run the installer using msiexec, e.g.
 `msiexec /i "SEToolboxSetup-01.120.006.1-en.msi"`
-
-### "threw an exception. ---> System.BadImageFormatException"
-If you see the words `BadImage` or `BadImageFormatException` when starting SEToolbox, this is because you have not correctly specified the path for the Space Engineers game files when [running SEToolbox for the first time].(https://github.com/midspace/SEToolbox/wiki/Installation/_edit#running-space-engineers-toolbox-the-first-time).
-
-To fix this, you must close the SEToolbox dialog, and start it again while holding down the `SHIFT` key.<br/>
-The dialog should appear during startup. You *must* specify the correct directory appropriate for your Windows System.<br/>
-* If you are running Windows **32 bit**, then make sure to choose the **'Bin' path**.<br/>
-* If you are running Windows **64 bit**, then make sure to choose the **'Bin64' path**.<br/>
-![](http://i.imgur.com/vHx0g74.png)
-
 
 ## Uninstalling
 
