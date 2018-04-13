@@ -5,7 +5,7 @@
 
 When you installed Space Engineers through Steam, it is supposed to create registry entries that allow it to be uninstalled.  
 These registry entries detail the exact location of the game.  
-![](http://i.imgur.com/Y87Rd69.png)  
+![](https://raw.githubusercontent.com/midspace/SEToolbox/master/Documentation/Images/FAQ_Issues_01.png)  
 If the registry entries aren't there, then it is possible that SEToolbox cannot find where the game is installed.
 
 If you don't have any registry entries at all, this may be because you recently moved your game folders or drives around. To fix this I recommend:
@@ -107,6 +107,6 @@ The application has started but it is not on my primary monitor.
 Any settings like the start up location on screen, or the stored location of Space Engineers can be reset when you start SEToolbox, simply by holding down the SHIFT key as you start up.  
 If you wish to check the settings that have been stored without reseting them, they can be found in the following location in the Registry.  
 `[HKEY_CURRENT_USER\Software\MidSpace\SEToolbox]`  
-![](http://i.imgur.com/hpKgZPH.png)
+![](https://raw.githubusercontent.com/midspace/SEToolbox/master/Documentation/Images/FAQ_Issues_02.png)
 
 *Return to [Home](./)*
