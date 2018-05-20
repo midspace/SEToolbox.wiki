@@ -25,7 +25,9 @@ One of the core features of SEToolbox is to preserve the save game and never to 
 
 
 ### Texts:
-Currently SEToolbox only officially supports English, but efforts are underway to add more Resource tags into the application to support other languages.
+Currently SEToolbox only officially supports English, but currently 99% of the application has Resource tags to support other languages. Currently there are no other translated versions. We are hopeful for some of the community will help in translating.
+
+To view the application during design time with the local resources, the Configuration must be set to `Any CPU`. The WPFLocalizeExtension or XAMLMarkupExtensions appears to have issues if the application is set to `x64`. Otherwise it compiles and debugs fine in Visual Studio in either `x64` or `Any CPU`.
 
 The Satellite resources are grouped into three.
 * SEToolbox/Properties/Resources*.resx are for SEToolbox specific resources.
