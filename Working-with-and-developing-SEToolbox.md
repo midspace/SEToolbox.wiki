@@ -90,6 +90,12 @@ Generally the release goes a lot like this.
 1. Go to the [Keen thread for SEToolbox](http://forums.keenswh.com/post/6638984).
 1. Post an update to the thread. Add any discussion and photos you think are necessary.
 
+## Release stats
+There is an github API for release stats (number of downloads), but you need to make a webpage.
+There are a few external sites that have created them already, so you check out our release stats here:
+https://www.somsubhra.com/github-release-stats/?username=midspace&repository=SEToolbox
+https://tooomm.github.io/github-release-stats/?username=midspace&repository=SEToolbox
+
 ## Keen Software House releases
 Living in Australia, Keen usually do their release around 2~5AM Friday my time.
 
