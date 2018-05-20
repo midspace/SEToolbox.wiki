@@ -93,7 +93,9 @@ Generally the release goes a lot like this.
 ## Release stats
 There is an github API for release stats (number of downloads), but you need to make a webpage.
 There are a few external sites that have created them already, so you check out our release stats here:
+
 https://www.somsubhra.com/github-release-stats/?username=midspace&repository=SEToolbox
+
 https://tooomm.github.io/github-release-stats/?username=midspace&repository=SEToolbox
 
 ## Keen Software House releases
