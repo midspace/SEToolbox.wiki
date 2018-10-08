@@ -14,7 +14,7 @@ There are two options. Visual Studio 2015 or 2017.  The options for Visual Studi
   * [Windows Installer XML (WiX) toolset](http://wixtoolset.org/releases/) - Generates the .msi installer package. 3.10.1 and above is recommended for Visual Studio 2015.
   * Shaders:
     * [Windows SDK for Windows 8.1 (Includes DirectX SDK)](http://msdn.microsoft.com/en-us/windows/desktop/aa904949) - binaries will be installed to C:\Program Files (x86)\Windows Kits\8.0\bin\x86
-    * [Shader Effects BuildTask and Templates.zip](https://wpf.codeplex.com/downloads/get/40167) or [Mirror](https://github.com/midspace/SEToolbox/blob/master/Documentation/Shader%20Effects%20BuildTask%20and%20Templates.zip) - Install the ShaderBuildTaskSetup.msi
+    * [Shader Effects BuildTask and Templates.zip](https://wpf.codeplex.com/downloads/get/40167) or [Mirror](https://github.com/midspace/SEToolbox/raw/master/Documentation/Shader%20Effects%20BuildTask%20and%20Templates.zip) - Install the ShaderBuildTaskSetup.msi
     * Shader [WPF Futures](https://wpf.codeplex.com/releases/view/14962) [Documentation](https://wpffx.codeplex.com/) - for any questions you have on the Shader.
     * Common [issues](http://blogs.msdn.com/b/chuckw/archive/2011/12/09/known-issue-directx-sdk-june-2010-setup-and-the-s1023-error.aspx) when installing the Shader.
 
