@@ -25,7 +25,8 @@ There are two options. Visual Studio 2015 or 2017.  The options for Visual Studi
     * SDKs, libraries, and frameworks / Windows 8.1 SDK
   * [Windows Installer XML (WiX) toolset](http://wixtoolset.org/releases/) - Generates the .msi installer package. 3.11.1
   * [WiX Toolset Visual Studio 2017 Extension](http://wixtoolset.org/releases/)
-
+  * Shaders:
+    * [Shader Effects BuildTask and Templates.zip](https://wpf.codeplex.com/downloads/get/40167) or [Mirror](https://github.com/midspace/SEToolbox/raw/master/Documentation/Shader%20Effects%20BuildTask%20and%20Templates.zip) - Install the ShaderBuildTaskSetup.msi
 
 ## Resources
 These don't need to be installed (But we need to be aware of any updates. Best to "Follow" the projects on GitHub to check for any new releases):
